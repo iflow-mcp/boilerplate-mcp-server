@@ -1,5 +1,5 @@
 {
-	"name": "@aashari/boilerplate-mcp-server",
+	"name": "@iflow-mcp/boilerplate-mcp-server",
 	"version": "1.14.0",
 	"description": "TypeScript MCP server boilerplate with STDIO and HTTP transport support, CLI tools, and extensible architecture",
 	"main": "dist/index.js",
